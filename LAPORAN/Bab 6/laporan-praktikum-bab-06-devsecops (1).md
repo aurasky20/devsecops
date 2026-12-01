@@ -1,4 +1,4 @@
-<img width="1798" height="532" alt="Screenshot 2026-11-24 211709" src="https://github.com/user-attachments/assets/a40209c7-075b-4a1f-8cc1-fd0fddd66175" /><img width="1707" height="447" alt="Screenshot 2026-10-31 224658" src="https://github.com/user-attachments/assets/a0d37b53-9ec2-4a97-8137-0b0bf075190e" /># LAPORAN PRAKTIKUM BAB 6
+# LAPORAN PRAKTIKUM BAB 6
 ## Centralized Logging dengan Fluent Bit dan PostgreSQL
 
 **Nama**: Aura Sasi Kirana Dharma A.
