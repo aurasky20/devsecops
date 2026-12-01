@@ -1,10 +1,8 @@
 # LAPORAN PRAKTIKUM BAB 6
 ## Centralized Logging dengan Fluent Bit dan PostgreSQL
 
-**Nama**: ........................................................  
-**NIM**: ..........................................................  
-**Kelas**: ........................................................  
-**Tanggal pelaksanaan**: 31 Oktober 2026  
+**Nama**: Aura Sasi Kirana Dharma A.
+**NRP**: 3126640022
 
 ## 1. Tujuan Praktikum
 
