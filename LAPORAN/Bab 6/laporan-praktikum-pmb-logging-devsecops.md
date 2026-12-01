@@ -1,9 +1,8 @@
 # LAPORAN PRAKTIKUM LOGGING PMB
 ## Diagnosis Insiden Aplikasi Nyata dengan Centralized Logging (Lanjutan Bab 6)
 
-**Nama**: ........................................................  
-**NIM**: ..........................................................  
-**Kelas**: ........................................................  
+**Nama**: Aura Sasi Kirana Dharma A.
+**NRP**: 3126640022
 **Tanggal pelaksanaan**: 31 Oktober 2026  
 
 ## 1. Tujuan Praktikum
