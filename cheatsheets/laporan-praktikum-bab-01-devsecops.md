@@ -1,10 +1,10 @@
 # LAPORAN PRAKTIKUM BAB 1
+
 ## Fondasi Teoretis dan Kerangka Kerja DevSecOps
 
-**Nama**: ........................................................  
-**NIM**: ..........................................................  
-**Kelas**: ........................................................  
-**Tanggal pelaksanaan**: 15 September 2026  
+**Nama**: Aura Sasi Kirana Dharma A.
+**NRP**: 3126640022
+**Kelas**: LJ D4 Teknik Informatika B
 
 ## 1. Tujuan Praktikum
 
@@ -16,25 +16,25 @@ Praktikum ini juga bertujuan melatih cara membaca hasil verifikasi secara kritis
 
 DevSecOps adalah pendekatan sosio-teknis yang mengintegrasikan keamanan ke dalam seluruh siklus hidup perangkat lunak, mulai dari perencanaan, pengembangan, build, pengujian, rilis, deployment, sampai operasi dan monitoring. DevSecOps bukan sekadar menambahkan security scanner ke dalam pipeline CI/CD.
 
-Prinsip *shift-left* menempatkan pemeriksaan keamanan sedini mungkin, misalnya melalui secure coding, secret scanning, SAST, SCA, dan threat modeling. Prinsip *shift-right* melengkapi pemeriksaan tersebut melalui monitoring, runtime detection, DAST, verifikasi deployment, dan pembelajaran pascainsiden. Keduanya diperlukan karena pemeriksaan statis tidak dapat menggambarkan seluruh kondisi runtime.
+Prinsip _shift-left_ menempatkan pemeriksaan keamanan sedini mungkin, misalnya melalui secure coding, secret scanning, SAST, SCA, dan threat modeling. Prinsip _shift-right_ melengkapi pemeriksaan tersebut melalui monitoring, runtime detection, DAST, verifikasi deployment, dan pembelajaran pascainsiden. Keduanya diperlukan karena pemeriksaan statis tidak dapat menggambarkan seluruh kondisi runtime.
 
 Baseline diperlukan agar eksperimen dapat direproduksi. Versi operating system, Git, Docker, Compose, OpenSSL, cURL, konfigurasi daemon, dan mekanisme keamanan host harus dicatat. Tanpa informasi tersebut, perbedaan hasil antarpraktikan sulit ditelusuri.
 
 ## 3. Alat dan Lingkungan
 
-| Komponen | Hasil identifikasi |
-|---|---|
-| Operating system | Ubuntu 24.04.3 LTS |
-| Kernel | Linux 6.18.44, x86_64 |
-| Pengguna eksekusi | `root` |
-| Direktori kerja | `/workspace/scratch/25f72c6b6644` |
-| Git | 2.51.1 |
-| OpenSSL | 3.0.13, 30 Januari 2024 |
-| cURL | 8.5.0 |
-| Docker Engine | Tidak tersedia (`docker: command not found`) |
-| Docker Compose | Tidak dapat diverifikasi karena Docker tidak tersedia |
+| Komponen          | Hasil identifikasi                                    |
+| ----------------- | ----------------------------------------------------- |
+| Operating system  | Ubuntu 24.04.3 LTS                                    |
+| Kernel            | Linux 6.18.44, x86_64                                 |
+| Pengguna eksekusi | `root`                                                |
+| Direktori kerja   | `/workspace/scratch/25f72c6b6644`                     |
+| Git               | 2.51.1                                                |
+| OpenSSL           | 3.0.13, 30 Januari 2024                               |
+| cURL              | 8.5.0                                                 |
+| Docker Engine     | Tidak tersedia (`docker: command not found`)          |
+| Docker Compose    | Tidak dapat diverifikasi karena Docker tidak tersedia |
 
-Catatan: penggunaan akun `root` hanya menggambarkan akun pada lingkungan pengujian ini. Untuk laboratorium nyata, penggunaan akun non-root lebih sesuai dengan prinsip *least privilege*.
+Catatan: penggunaan akun `root` hanya menggambarkan akun pada lingkungan pengujian ini. Untuk laboratorium nyata, penggunaan akun non-root lebih sesuai dengan prinsip _least privilege_.
 
 ## 4. Langkah Praktikum
 
@@ -89,18 +89,18 @@ stat -c '%A %n' \
 
 ### 5.1 Hasil Perintah Utama
 
-| Pemeriksaan | Hasil aktual | Status |
-|---|---|---|
-| Struktur direktori lab | `app`, `policy`, `reports`, `sbom`, dan `keys` berhasil dibuat | Terpenuhi |
-| `docker version` | `docker: command not found` | Gagal/terblokir |
-| `docker compose version` | Tidak dapat dijalankan karena Docker tidak tersedia | Gagal/terblokir |
-| `git --version` | `git version 2.51.1` | Terpenuhi |
-| `openssl version` | `OpenSSL 3.0.13 30 Jan 2024` | Terpenuhi |
-| `curl --version` | `curl 8.5.0` | Terpenuhi |
-| `docker info ... SecurityOptions` | `docker: command not found` | Gagal/terblokir |
-| Direktori `reports`, `sbom`, `keys` tersedia | Ketiga direktori tersedia | Terpenuhi sebagian |
-| Permission direktori | `drwxr-xr-x` | Teridentifikasi; perlu hardening |
-| Direktori bukan web root | Berada di bawah workspace, tetapi konfigurasi web server tidak diperiksa | Belum terverifikasi |
+| Pemeriksaan                                  | Hasil aktual                                                             | Status                           |
+| -------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------- |
+| Struktur direktori lab                       | `app`, `policy`, `reports`, `sbom`, dan `keys` berhasil dibuat           | Terpenuhi                        |
+| `docker version`                             | `docker: command not found`                                              | Gagal/terblokir                  |
+| `docker compose version`                     | Tidak dapat dijalankan karena Docker tidak tersedia                      | Gagal/terblokir                  |
+| `git --version`                              | `git version 2.51.1`                                                     | Terpenuhi                        |
+| `openssl version`                            | `OpenSSL 3.0.13 30 Jan 2024`                                             | Terpenuhi                        |
+| `curl --version`                             | `curl 8.5.0`                                                             | Terpenuhi                        |
+| `docker info ... SecurityOptions`            | `docker: command not found`                                              | Gagal/terblokir                  |
+| Direktori `reports`, `sbom`, `keys` tersedia | Ketiga direktori tersedia                                                | Terpenuhi sebagian               |
+| Permission direktori                         | `drwxr-xr-x`                                                             | Teridentifikasi; perlu hardening |
+| Direktori bukan web root                     | Berada di bawah workspace, tetapi konfigurasi web server tidak diperiksa | Belum terverifikasi              |
 
 ### 5.2 Bukti Output
 
@@ -147,7 +147,7 @@ Hasil `SecurityOptions`, apabila tersedia nanti, hanya menunjukkan mekanisme kea
 1. Menyediakan Linux host atau VM khusus laboratorium.
 2. Menginstal Docker Engine dan Docker Compose plugin v2 dari repository resmi.
 3. Mengulang `docker version`, `docker compose version`, `docker info`, dan `SecurityOptions`.
-4. Menggunakan akun praktikum non-root dan menerapkan *least privilege*.
+4. Menggunakan akun praktikum non-root dan menerapkan _least privilege_.
 5. Menetapkan permission lebih ketat untuk direktori `keys` setelah kebutuhan akses ditentukan.
 6. Membuktikan bahwa direktori laporan, SBOM, dan kunci tidak diekspos oleh web server.
 7. Menulis hasil baseline ke repository Git dengan menghapus atau menyamarkan secret sensitif.
@@ -161,5 +161,5 @@ Baseline dapat dinyatakan lengkap setelah Docker tersedia, pemeriksaan diulang, 
 ## 10. Referensi
 
 1. Ferry Astika Saputra, “Bab 1 — Fondasi Teoretis dan Kerangka Kerja DevSecOps,” repository DevSecOps PENS, `bab-01.md`, diakses 15 September 2026: https://github.com/ferryas-pens/devsecops/blob/main/bab-01.md
-2. NIST SP 800-218, *Secure Software Development Framework (SSDF) Version 1.1*.
-3. OWASP, *DevSecOps Guideline*.
+2. NIST SP 800-218, _Secure Software Development Framework (SSDF) Version 1.1_.
+3. OWASP, _DevSecOps Guideline_.
